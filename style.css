@@ -73,67 +73,64 @@ a { text-decoration: none; color: inherit; }
 .text-light { color: var(--text-light); }
 .text-maroon { color: var(--maroon); }
 
-/* ========== NAVBAR ========== */
+/* ========== ELEGANT NAVBAR ========== */
 .navbar {
   position: fixed;
   top: 0; left: 0; right: 0;
   z-index: 1000;
-  background: rgba(249, 246, 239, 0.85); /* Medyo transparent */
-  backdrop-filter: blur(15px); /* Mas malakas na blur */
-  border-bottom: 2px solid var(--maroon); /* Kapal ng border */
-  transition: all 0.3s ease;
+  background: rgba(249, 246, 239, 0.98); /* Halos solid cream para malinis */
+  backdrop-filter: blur(15px);
+  border-bottom: 1px solid rgba(74, 28, 36, 0.1); /* Napakamanipis at subtle na border */
+  transition: all 0.4s ease;
 }
 
 .nav-container {
   max-width: 1200px;
   margin: 0 auto;
-  padding: 24px 24px; /* Dinagdagan ang taas */
+  padding: 24px 24px; /* Medyo mas maluwag para makahinga */
   display: flex;
   justify-content: space-between;
   align-items: center;
 }
 
+/* Eleganteng Logo */
 .logo {
   font-family: var(--font-serif);
-  font-size: 1.6rem; /* Pinalaki ang logo */
+  font-size: 1.5rem;
   font-weight: 600;
-  letter-spacing: 3px;
+  letter-spacing: 4px; /* Mas malawak na spacing */
   color: var(--maroon);
   transition: color 0.3s ease;
 }
 
-.logo:hover {
-  color: var(--pink-light);
-  text-shadow: 2px 2px 0px var(--maroon); /* Cute shadow effect */
-}
-
+/* Eleganteng Links */
 .nav-links { 
   display: flex; 
-  gap: 36px; 
+  gap: 40px; /* Mas malaki ang pagitan */
   list-style: none; 
 }
 
 .nav-links a {
-  font-family: var(--font-display); /* Ginamit yung modern font */
-  font-size: 0.85rem;
+  font-family: var(--font-sans);
+  font-size: 0.75rem; /* Mas maliit nang konti pero malinaw */
   text-transform: uppercase;
-  letter-spacing: 2px;
-  font-weight: 600;
+  letter-spacing: 2.5px; /* Sopistikadong spacing */
+  font-weight: 500;
   color: var(--text-dark);
   position: relative;
   transition: color 0.3s ease;
 }
 
-/* Hover effect: Lalabas ang underline */
+/* Kapag hinover, magbabago ang kulay at may lalabas na maliit na guhit */
 .nav-links a::after {
   content: '';
   position: absolute;
   width: 0;
-  height: 2px;
+  height: 1px; /* Maninipis na guhit */
   bottom: -6px;
   left: 50%;
   background-color: var(--maroon);
-  transition: all 0.3s ease;
+  transition: all 0.4s ease;
   transform: translateX(-50%);
 }
 
@@ -144,7 +141,6 @@ a { text-decoration: none; color: inherit; }
 .nav-links a:hover::after {
   width: 100%;
 }
-
 /* ========== LACE & POLKA DOT BORDER ========== */
 .header-border-container {
   width: 100%;
