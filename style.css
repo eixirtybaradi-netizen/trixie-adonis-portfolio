@@ -78,16 +78,16 @@ a { text-decoration: none; color: inherit; }
   position: fixed;
   top: 0; left: 0; right: 0;
   z-index: 1000;
-  background: rgba(249, 246, 239, 0.98); /* Halos solid cream para malinis */
+  background: rgba(249, 246, 239, 0.98); 
   backdrop-filter: blur(15px);
-  border-bottom: 1px solid rgba(74, 28, 36, 0.1); /* Napakamanipis at subtle na border */
+  border-bottom: 1px solid rgba(74, 28, 36, 0.1); 
   transition: all 0.4s ease;
 }
 
 .nav-container {
   max-width: 1200px;
   margin: 0 auto;
-  padding: 24px 24px; /* Medyo mas maluwag para makahinga */
+  padding: 24px 24px; 
   display: flex;
   justify-content: space-between;
   align-items: center;
@@ -98,7 +98,7 @@ a { text-decoration: none; color: inherit; }
   font-family: var(--font-serif);
   font-size: 1.5rem;
   font-weight: 600;
-  letter-spacing: 4px; /* Mas malawak na spacing */
+  letter-spacing: 4px; 
   color: var(--maroon);
   transition: color 0.3s ease;
 }
@@ -106,27 +106,27 @@ a { text-decoration: none; color: inherit; }
 /* Eleganteng Links */
 .nav-links { 
   display: flex; 
-  gap: 40px; /* Mas malaki ang pagitan */
+  gap: 40px; 
   list-style: none; 
 }
 
 .nav-links a {
   font-family: var(--font-sans);
-  font-size: 0.75rem; /* Mas maliit nang konti pero malinaw */
+  font-size: 0.75rem; 
   text-transform: uppercase;
-  letter-spacing: 2.5px; /* Sopistikadong spacing */
+  letter-spacing: 2.5px; 
   font-weight: 500;
   color: var(--text-dark);
   position: relative;
   transition: color 0.3s ease;
 }
 
-/* Kapag hinover, magbabago ang kulay at may lalabas na maliit na guhit */
+/* Hover effect: Maninipis na guhit sa ilalim */
 .nav-links a::after {
   content: '';
   position: absolute;
   width: 0;
-  height: 1px; /* Maninipis na guhit */
+  height: 1px; 
   bottom: -6px;
   left: 50%;
   background-color: var(--maroon);
@@ -141,6 +141,60 @@ a { text-decoration: none; color: inherit; }
 .nav-links a:hover::after {
   width: 100%;
 }
+
+/* ========== HERO ========== */
+.hero {
+  background-color: var(--maroon);
+  padding: 180px 0 0 0; 
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  text-align: center;
+  position: relative;
+  color: var(--cream);
+  overflow: hidden;
+}
+
+.hero-content {
+  margin-bottom: 60px; 
+  padding: 0 24px; 
+  width: 100%;
+  position: relative;
+  z-index: 2;
+}
+
+.hero-content h1 {
+  font-family: var(--font-serif);
+  font-size: clamp(3rem, 6vw, 5rem);
+  font-weight: 400;
+  margin-bottom: 10px;
+  line-height: 1.1;
+  color: var(--pink-light);
+}
+
+.hero-content h1 .script {
+  font-family: var(--font-cursive);
+  font-size: 1.3em; 
+  color: var(--pink-light);
+  margin-right: -10px; 
+}
+
+.hero-content h2 {
+  font-family: var(--font-serif);
+  font-size: clamp(2rem, 4vw, 3.5rem);
+  font-weight: 400;
+  letter-spacing: 2px;
+  margin-bottom: 20px;
+}
+
+.hero-content p {
+  font-family: var(--font-sans);
+  font-size: 1rem;
+  letter-spacing: 1px;
+  color: var(--pink-light);
+  opacity: 0.8;
+}
+
 /* ========== LACE & POLKA DOT BORDER ========== */
 .header-border-container {
   width: 100%;
@@ -528,7 +582,6 @@ a { text-decoration: none; color: inherit; }
   max-width: 450px; 
   position: relative;
   z-index: 2;
-  /* Walang transition o transform para hindi gumalaw */
 }
 
 .arched-img {
