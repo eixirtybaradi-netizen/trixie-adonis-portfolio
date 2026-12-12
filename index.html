@@ -12,6 +12,7 @@
   <link rel="stylesheet" href="style.css">
 </head>
 <body>
+
   <!-- INTRO ANIMATION -->
   <div id="intro-screen">
     <div class="intro-stripes"></div>
@@ -26,13 +27,14 @@
         <img src="images/pfp.jpg" alt="Trixie Adonis">
       </div>
 
-      <!-- Cute Envelopes -->
+      <!-- Cute Envelopes (Pwede mong palitan ng totoong image kung meron ka) -->
       <div class="intro-envelopes">
         <img src="https://cdn-icons-png.flaticon.com/512/2875/2875466.png" alt="Envelope">
         <img src="https://cdn-icons-png.flaticon.com/512/2875/2875466.png" alt="Envelope">
       </div>
     </div>
   </div>
+
   <!-- CUSTOM CURSOR -->
   <div class="cursor-dot" id="cursorDot"></div>
   <div class="cursor-outline" id="cursorOutline"></div>
@@ -452,6 +454,16 @@
       card.addEventListener('mouseleave', () => {
         card.style.transform = `perspective(1000px) rotateX(0) rotateY(0) scale3d(1, 1, 1)`;
       });
+    });
+
+    // ================= INTRO ANIMATION =================
+    window.addEventListener('load', () => {
+      setTimeout(() => {
+        const intro = document.getElementById('intro-screen');
+        if (intro) {
+          intro.classList.add('hidden');
+        }
+      }, 3500); // 3500ms = 3.5 seconds
     });
   </script>
 </body>
