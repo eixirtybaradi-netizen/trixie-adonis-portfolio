@@ -618,35 +618,37 @@ a { text-decoration: none; color: inherit; }
 .nav-btn.prev { left: 30px; }
 .nav-btn.next { right: 30px; }
 
-/* Mobile Adjustments for Lightbox */
-@media (max-width: 768px) {
-  .nav-btn.prev { left: 10px; }
-  .nav-btn.next { right: 10px; }
-  .close-btn { top: 10px; right: 10px; }
-}
-
 /* ========== RESPONSIVE (Para sa Mobile) ========== */
 @media (max-width: 900px) {
-  /* Ayusin ang Navigation Bar */
+  /* 1. Ayusin ang Navigation Bar */
+  .nav-container {
+    flex-direction: column;
+    gap: 10px;
+    padding: 15px;
+  }
   .nav-links { 
-    display: none; /* Itatago muna natin ang menu links sa mobile para hindi sumabog ang layout */
+    flex-wrap: wrap; 
+    justify-content: center;
+    gap: 12px;
+  }
+  .nav-links a {
+    font-size: 0.75rem; 
   }
   
-  /* Paliliitan ang mga Titles */
+  /* 2. Paliliitan ang mga Titles */
   .section-title {
     font-size: 2.5rem;
     text-align: center;
   }
-  
   .hero-content h1 {
-    font-size: 3rem;
+    font-size: 2.8rem;
+    line-height: 1.2;
   }
-
   .footer h2 {
-    font-size: 2.5rem;
+    font-size: 2.2rem;
   }
 
-  /* About Section */
+  /* 3. About Section */
   .about-grid { 
     grid-template-columns: 1fr; 
     text-align: center; 
@@ -662,7 +664,7 @@ a { text-decoration: none; color: inherit; }
     justify-content: center; 
   } 
 
-  /* Reviews Section */
+  /* 4. Reviews Section */
   .split-grid { 
     grid-template-columns: 1fr; 
     gap: 40px; 
@@ -671,14 +673,19 @@ a { text-decoration: none; color: inherit; }
     padding: 24px;
   }
 
-  /* Hero at Slider */
+  /* 5. Hero at Slider */
   .hero { 
-    padding-top: 140px; 
+    padding-top: 160px; 
   }
   .hero-content { 
     margin-bottom: 40px; 
   }
   .work-card { 
-    flex: 0 0 85vw; /* Para halos kalahati ng screen ng phone sakop ng card */
+    flex: 0 0 85vw; 
   }
+  
+  /* Lightbox Mobile */
+  .nav-btn.prev { left: 10px; }
+  .nav-btn.next { right: 10px; }
+  .close-btn { top: 10px; right: 10px; }
 }
