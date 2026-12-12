@@ -41,7 +41,7 @@
     
     <div class="header-border-container">
       <div class="white-lace-edge"></div>
-      <div class="pink-polka-dots parallax" data-speed="2"></div>
+      <div class="pink-polka-dots"></div>
     </div>
   </header>
 
@@ -279,7 +279,6 @@
         </form>
       </div>
       
-      <!-- Tinanggalan ng parallax effect para manatili sa pwesto -->
       <div class="testi-right reveal">
         <div class="pattern-bg">
           <img src="images/review-pic.jpg" alt="Good things are coming" class="arched-img">
@@ -411,16 +410,6 @@
     }, { threshold: 0.15 });
 
     revealElements.forEach(el => revealObserver.observe(el));
-
-    // ================= PARALLAX EFFECT (Sa Hero lang) =================
-    window.addEventListener('scroll', () => {
-      const parallaxElements = document.querySelectorAll('.parallax');
-      parallaxElements.forEach(el => {
-        const speed = el.getAttribute('data-speed');
-        const yPos = -(window.scrollY * speed / 10);
-        el.style.transform = `translateY(${yPos}px)`;
-      });
-    });
 
     // ================= 3D TILT EFFECT =================
     const tiltCards = document.querySelectorAll('.tilt');
