@@ -696,7 +696,7 @@ a { text-decoration: none; color: inherit; }
 .nav-btn.prev { left: 30px; }
 .nav-btn.next { right: 30px; }
 
-/* ========== INTRO ANIMATION ========== */
+/* ========== INTRO ANIMATION (Geometric Scrapbook) ========== */
 #intro-screen {
   position: fixed;
   top: 0; left: 0; width: 100vw; height: 100vh;
@@ -719,97 +719,92 @@ a { text-decoration: none; color: inherit; }
   top: 0; left: 0; width: 100%; height: 100%;
   background-image: repeating-linear-gradient(
     90deg,
-    rgba(244, 227, 227, 0.2),
-    rgba(244, 227, 227, 0.2) 20px,
+    rgba(244, 227, 227, 0.15),
+    rgba(244, 227, 227, 0.15) 20px,
     transparent 20px,
     transparent 40px
   );
   z-index: 1;
+  animation: slideStripes 20s linear infinite;
 }
 
-.intro-content {
+@keyframes slideStripes {
+  0% { background-position: 0 0; }
+  100% { background-position: 400px 0; }
+}
+
+.geo-circle {
   position: relative;
   z-index: 2;
+  width: 0;
+  height: 0;
+  background-color: var(--cream);
+  border-radius: 50%;
   display: flex;
+  justify-content: center;
   align-items: center;
-  gap: 40px;
-  padding: 40px;
-  background-color: rgba(249, 246, 239, 0.95);
-  border-radius: 12px;
-  box-shadow: 0 20px 50px rgba(0,0,0,0.3);
-  transform: scale(0.8) translateY(20px);
-  opacity: 0;
-  animation: popIn 1s cubic-bezier(0.175, 0.885, 0.32, 1.275) forwards;
+  box-shadow: 0 0 50px rgba(249, 246, 239, 0.2);
+  animation: expandCircle 1.5s cubic-bezier(0.175, 0.885, 0.32, 1.275) forwards;
   animation-delay: 0.5s;
 }
 
-@keyframes popIn {
-  to {
-    transform: scale(1) translateY(0);
-    opacity: 1;
-  }
+@keyframes expandCircle {
+  0% { width: 0; height: 0; opacity: 0; }
+  100% { width: 350px; height: 350px; opacity: 1; }
 }
 
-.intro-text h1 {
-  font-family: var(--font-serif);
-  font-size: 4rem;
-  font-style: italic;
+.geo-text {
+  text-align: center;
+  opacity: 0;
+  animation: fadeInText 1s ease forwards;
+  animation-delay: 2s;
+}
+
+.geo-text h1 {
+  font-family: var(--font-cursive);
+  font-size: 4.5rem;
   color: var(--maroon);
-  line-height: 1;
-  margin-bottom: 10px;
+  line-height: 0.9;
+  margin-bottom: 5px;
 }
 
-.intro-text p {
+.geo-text p {
   font-family: var(--font-display);
-  font-size: 1.2rem;
+  font-size: 1rem;
   color: var(--maroon);
-  letter-spacing: 2px;
+  letter-spacing: 3px;
   text-transform: uppercase;
 }
 
-.intro-stamp {
-  position: relative;
-  background: var(--cream);
-  padding: 8px;
-  -webkit-mask-image: radial-gradient(circle at 10px 0, transparent 10px, black 11px);
-  mask-image: radial-gradient(circle at 10px 0, transparent 10px, black 11px);
-  -webkit-mask-size: 20px 100%;
-  mask-size: 20px 100%;
-  -webkit-mask-repeat: repeat-x;
-  mask-repeat: repeat-x;
-  transform: rotate(5deg);
-  box-shadow: 5px 5px 0px rgba(0,0,0,0.1);
-}
-
-.intro-stamp img {
-  width: 180px;
-  height: 220px;
-  object-fit: cover;
-  border-radius: 2px;
-}
-
-.intro-envelopes {
-  position: absolute;
-  bottom: -30px;
-  right: 20px;
-  display: flex;
-  gap: 10px;
-  transform: rotate(-10deg);
-}
-
-.intro-envelopes img {
-  width: 80px;
-  opacity: 0;
-  animation: slideUp 0.8s ease forwards;
-}
-
-.intro-envelopes img:nth-child(1) { animation-delay: 1.2s; transform: rotate(-15deg); }
-.intro-envelopes img:nth-child(2) { animation-delay: 1.4s; transform: rotate(10deg); }
-
-@keyframes slideUp {
-  from { opacity: 0; transform: translateY(30px); }
+@keyframes fadeInText {
+  from { opacity: 0; transform: translateY(10px); }
   to { opacity: 1; transform: translateY(0); }
 }
+
+.geo-star, .geo-dot {
+  position: absolute;
+  color: var(--maroon);
+  opacity: 0;
+  animation: fadeInText 0.5s ease forwards;
+}
+
+.geo-star {
+  font-size: 1.5rem;
+  animation-delay: 2.5s;
+}
+
+.geo-dot {
+  width: 8px;
+  height: 8px;
+  background-color: var(--pink-light);
+  border-radius: 50%;
+  animation-delay: 2.5s;
+}
+
+.star-1 { top: -20px; right: -10px; animation-delay: 2.2s; }
+.star-2 { bottom: 10px; left: -20px; animation-delay: 2.4s; font-size: 1rem; }
+.dot-1 { top: 40%; left: -40px; animation-delay: 2.6s; }
+.dot-2 { bottom: -30px; right: 40px; width: 12px; height: 12px; animation-delay: 2.8s; }
 
 /* ========== RESPONSIVE (Para sa Mobile) ========== */
 @media (max-width: 900px) {
@@ -856,12 +851,13 @@ a { text-decoration: none; color: inherit; }
   .tilt { transform: none !important; }
 
   /* Intro Mobile */
-  .intro-content {
-    flex-direction: column;
-    gap: 20px;
-    padding: 30px;
-    margin: 20px;
+  .geo-circle {
+    animation: expandCircleMobile 1.5s cubic-bezier(0.175, 0.885, 0.32, 1.275) forwards;
+    animation-delay: 0.5s;
   }
-  .intro-text h1 { font-size: 2.5rem; }
-  .intro-stamp img { width: 120px; height: 150px; }
+  @keyframes expandCircleMobile {
+    0% { width: 0; height: 0; opacity: 0; }
+    100% { width: 280px; height: 280px; opacity: 1; }
+  }
+  .geo-text h1 { font-size: 3.5rem; }
 }
