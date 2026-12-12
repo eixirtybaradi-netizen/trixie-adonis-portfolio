@@ -18,16 +18,16 @@
     <div class="nav-container">
       <a href="#" class="logo">TRIXIE ADONIS</a>
       <ul class="nav-links">
-        <li><a href="#services">Services</a></li>
-        <li><a href="#work">Work</a></li>
+        <li><a href="#work">Portfolio</a></li>
         <li><a href="#about">About</a></li>
+        <li><a href="#services">Services</a></li>
         <li><a href="#testimonials">Reviews</a></li>
         <li><a href="#contact">Contact</a></li>
       </ul>
     </div>
   </nav>
 
-  <!-- HERO -->
+  <!-- 1. HERO -->
   <header class="hero">
     <div class="hero-content">
       <h1><span class="script">G</span>raphic <span class="script">A</span>rtist</h1>
@@ -41,7 +41,116 @@
     </div>
   </header>
 
-  <!-- 1. SERVICES SECTION -->
+  <!-- 2. SELECTED WORKS SECTION (Pangalawa na) -->
+  <section id="work" class="section bg-pink-light">
+    <div class="container">
+      <h2 class="section-title">Selected Works</h2>
+      <p class="section-subtitle">A glimpse of my recent projects &rarr;</p>
+      
+      <div class="work-slider">
+        <!-- 1st: Bloomera -->
+        <div class="work-card project-card">
+          <div class="card-image" onclick="openModal('bloomera')">
+            <img src="images/bloomera.jpg" alt="Bloomera">
+          </div>
+          <div class="card-content">
+            <h3>Bloomera</h3>
+            <p>Floral E-commerce Website</p>
+            <span class="project-year">2026</span>
+          </div>
+        </div>
+
+        <!-- 2nd: Findora App -->
+        <div class="work-card project-card">
+          <div class="card-image" onclick="openModal('findora')">
+            <img src="images/findora.jpg" alt="Findora App">
+          </div>
+          <div class="card-content">
+            <h3>Findora App</h3>
+            <p>University Recovery Mobile App</p>
+            <span class="project-year">2026</span>
+          </div>
+        </div>
+
+        <!-- 3rd: Student Portal -->
+        <div class="work-card project-card">
+          <div class="card-image" onclick="openModal('uep-portal')">
+            <img src="images/uep-portal.jpg" alt="UEP Student Portal">
+          </div>
+          <div class="card-content">
+            <h3>Student Portal</h3>
+            <p>Registration & Login UI</p>
+            <span class="project-year">2026</span>
+          </div>
+        </div>
+
+        <!-- 4th: Event Tracker -->
+        <div class="work-card project-card">
+          <div class="card-image" onclick="openModal('event-tracker')">
+            <img src="images/event-tracker.jpg" alt="Event Tracker">
+          </div>
+          <div class="card-content">
+            <h3>Event Tracker</h3>
+            <p>UEP Student Portal</p>
+            <span class="project-year">2026</span>
+          </div>
+        </div>
+
+        <!-- 5th: Instagram Clone -->
+        <div class="work-card project-card">
+          <div class="card-image" onclick="openModal('instagram-clone')">
+            <img src="images/instagram-clone.jpg" alt="Instagram Clone">
+          </div>
+          <div class="card-content">
+            <h3>Instagram Clone</h3>
+            <p>Web Application UI</p>
+            <span class="project-year">2026</span>
+          </div>
+        </div>
+
+        <!-- 6th: Digital Masterpieces -->
+        <div class="work-card project-card">
+          <div class="card-image" onclick="openModal('portfolio')">
+            <img src="images/portfolio.jpg" alt="Digital Masterpieces">
+          </div>
+          <div class="card-content">
+            <h3>Digital Masterpieces</h3>
+            <p>Personal Portfolio Design</p>
+            <span class="project-year">2026</span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 3. ABOUT SECTION (Bagong Design base sa inspo mo) -->
+  <section id="about" class="section bg-cream">
+    <div class="container about-layout">
+      
+      <!-- Kaliwa: Picture na may Scalloped Border -->
+      <div class="about-img-wrapper">
+        <img src="images/pfp.jpg" alt="Trixie Adonis" class="about-scalloped-img">
+      </div>
+
+      <!-- Kanan: Text at Tags -->
+      <div class="about-text-content">
+        <p class="intro-label">A LITTLE INTRODUCTION</p>
+        <h2>Hello, Lovely!<br>I'm Trixie Adonis.</h2>
+        <p>I'm a graphic artist who loves turning everyday ideas into meaningful visual stories. With a passion for creating bold, engaging, and visually appealing designs, I help brands showcase their products in a way that feels genuine and relatable.</p>
+        
+        <!-- Tags -->
+        <div class="about-tags">
+          <span>Authentic Storytelling</span>
+          <span>Creative Visuals</span>
+          <span>Relatable Content</span>
+          <span>Brand-Focused Ideas</span>
+        </div>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- 4. SERVICES SECTION -->
   <section id="services" class="section bg-cream">
     <div class="container">
       <h2 class="section-title">What I Can Help You With</h2>
@@ -122,125 +231,15 @@
     </div>
   </section>
 
-  <!-- 2. SELECTED WORKS SECTION -->
-  <section id="work" class="section bg-pink-light">
-    <div class="container">
-      <h2 class="section-title">Selected Works</h2>
-      <p class="section-subtitle">A glimpse of my recent projects &rarr;</p>
-      
-      <div class="work-slider">
-        <!-- 1st: Bloomera -->
-        <div class="work-card project-card">
-          <div class="card-image" onclick="openModal('bloomera')">
-            <img src="images/bloomera.jpg" alt="Bloomera">
-          </div>
-          <div class="card-content">
-            <h3>Bloomera</h3>
-            <p>Floral E-commerce Website</p>
-            <span class="project-year">2026</span>
-          </div>
-        </div>
-
-        <!-- 2nd: Findora App -->
-        <div class="work-card project-card">
-          <div class="card-image" onclick="openModal('findora')">
-            <img src="images/findora.jpg" alt="Findora App">
-          </div>
-          <div class="card-content">
-            <h3>Findora App</h3>
-            <p>University Recovery Mobile App</p>
-            <span class="project-year">2026</span>
-          </div>
-        </div>
-
-        <!-- 3rd: Student Portal -->
-        <div class="work-card project-card">
-          <div class="card-image" onclick="openModal('uep-portal')">
-            <img src="images/uep-portal.jpg" alt="UEP Student Portal">
-          </div>
-          <div class="card-content">
-            <h3>Student Portal</h3>
-            <p>Registration & Login UI</p>
-            <span class="project-year">2026</span>
-          </div>
-        </div>
-
-        <!-- 4th: Event Tracker -->
-        <div class="work-card project-card">
-          <div class="card-image" onclick="openModal('event-tracker')">
-            <img src="images/event-tracker.jpg" alt="Event Tracker">
-          </div>
-          <div class="card-content">
-            <h3>Event Tracker</h3>
-            <p>UEP Student Portal</p>
-            <span class="project-year">2026</span>
-          </div>
-        </div>
-
-        <!-- 5th: Instagram Clone -->
-        <div class="work-card project-card">
-          <div class="card-image" onclick="openModal('instagram-clone')">
-            <img src="images/instagram-clone.jpg" alt="Instagram Clone">
-          </div>
-          <div class="card-content">
-            <h3>Instagram Clone</h3>
-            <p>Web Application UI</p>
-            <span class="project-year">2026</span>
-          </div>
-        </div>
-
-        <!-- 6th: Digital Masterpieces -->
-        <div class="work-card project-card">
-          <div class="card-image" onclick="openModal('portfolio')">
-            <img src="images/portfolio.jpg" alt="Digital Masterpieces">
-          </div>
-          <div class="card-content">
-            <h3>Digital Masterpieces</h3>
-            <p>Personal Portfolio Design</p>
-            <span class="project-year">2026</span>
-          </div>
-        </div>
-
-      </div>
-    </div>
-  </section>
-
-  <!-- 3. ABOUT SECTION -->
-  <section id="about" class="section bg-maroon text-light">
-    <div class="container about-grid">
-      
-      <div class="about-left">
-        <h2 class="section-title text-light">About Me</h2>
-        <p>I create thoughtful designs that help brands stand out and connect with their audience.</p>
-        <a href="#contact" class="btn-outline-light">Hire Me</a>
-      </div>
-      
-      <div class="about-center">
-        <p>"With years of experience, I blend strategy with aesthetics to build visual stories that last. I believe good design is not just what it looks like, but how it makes people feel."</p>
-      </div>
-      
-      <div class="about-right">
-        <div class="about-image-container">
-          <!-- Walang box, may vintage effect -->
-          <img src="images/pfp.jpg" alt="Trixie Adonis" class="about-arched-img">
-          <h3 class="script-text">Trixie Adonis</h3>
-          <p>Visual Designer</p>
-          <a href="#contact" class="link-underline">Get in touch</a>
-        </div>
-      </div>
-      
-    </div>
-  </section>
-
   <!-- TICKER TAPE -->
-  <div class="ticker bg-cream text-maroon border-top">
+  <div class="ticker bg-maroon text-light border-top">
     <div class="ticker-content">
       <span>LET'S COLLABORATE * LET'S COLLABORATE * LET'S COLLABORATE * </span>
       <span>LET'S COLLABORATE * LET'S COLLABORATE * LET'S COLLABORATE * </span>
     </div>
   </div>
 
-  <!-- 4. TESTIMONIALS / COMMENT FORM SECTION -->
+  <!-- 5. TESTIMONIALS / COMMENT FORM SECTION -->
   <section id="testimonials" class="section bg-pink-light">
     <div class="container split-grid">
       
@@ -248,18 +247,15 @@
         <h2 class="section-title">Leave a Review</h2>
         <p class="section-subtitle">Worked with me? I'd love to hear your thoughts!</p>
         
-        <!-- Comment Form -->
         <form class="review-form">
           <div class="form-group">
             <label for="name">Your Name</label>
             <input type="text" id="name" placeholder="e.g. Maria Santos" required>
           </div>
-          
           <div class="form-group">
             <label for="message">Your Review</label>
             <textarea id="message" rows="4" placeholder="Share your experience working with me..." required></textarea>
           </div>
-          
           <button type="submit" class="btn-submit">Submit Review</button>
         </form>
       </div>
@@ -276,7 +272,6 @@
   <!-- FOOTER -->
   <footer id="contact" class="footer bg-maroon text-light">
     <div class="container footer-content">
-      
       <h2>Let's create something great.</h2>
       <p class="footer-sub">Have a project in mind? Send me a message.</p>
       
@@ -291,52 +286,31 @@
       </div>
       
       <p class="copyright">&copy; 2025 Trixie Adonis. All rights reserved.</p>
-      
     </div>
   </footer>
 
   <!-- LIGHTBOX MODAL -->
   <div id="lightbox" class="lightbox" onclick="closeModal(event)">
     <button class="close-btn" onclick="closeModal(event)">&times;</button>
-    
     <button class="nav-btn prev" onclick="changeImage(-1, event)">&#10094;</button>
     <button class="nav-btn next" onclick="changeImage(1, event)">&#10095;</button>
-    
     <img id="lightbox-img" src="" alt="Project Screenshot">
   </div>
 
   <script>
-    // DITO NAKA-LISTA ANG LAHAT NG PICTURES MO
     const projectsData = {
-      "event-tracker": [
-        "images/event-tracker.jpg"
-      ],
-      "instagram-clone": [
-        "images/instagram-clone.jpg"
-      ],
-      "portfolio": [
-        "images/portfolio.jpg"
-      ],
-      "uep-portal": [
-        "images/uep-portal.jpg"
-      ],
+      "event-tracker": ["images/event-tracker.jpg"],
+      "instagram-clone": ["images/instagram-clone.jpg"],
+      "portfolio": ["images/portfolio.jpg"],
+      "uep-portal": ["images/uep-portal.jpg"],
       "bloomera": [
-        "images/bloomera.jpg",
-        "images/bloomera-2.jpg",
-        "images/bloomera-3.jpg",
-        "images/bloomera-4.jpg",
-        "images/bloomera-5.jpg",
-        "images/bloomera-6.jpg",
-        "images/bloomera-7.jpg",
-        "images/bloomera-8.jpg"
+        "images/bloomera.jpg", "images/bloomera-2.jpg", "images/bloomera-3.jpg", 
+        "images/bloomera-4.jpg", "images/bloomera-5.jpg", "images/bloomera-6.jpg", 
+        "images/bloomera-7.jpg", "images/bloomera-8.jpg"
       ],
       "findora": [
-        "images/findora.jpg",
-        "images/findora-2.jpg",
-        "images/findora-3.jpg",
-        "images/findora-4.jpg",
-        "images/findora-5.jpg",
-        "images/findora-6.jpg",
+        "images/findora.jpg", "images/findora-2.jpg", "images/findora-3.jpg", 
+        "images/findora-4.jpg", "images/findora-5.jpg", "images/findora-6.jpg", 
         "images/findora-7.jpg"
       ]
     };
@@ -351,7 +325,6 @@
       currentProjectImages = projectsData[projectKey];
       currentIndex = 0;
       lightboxImg.src = currentProjectImages[currentIndex];
-      
       if (currentProjectImages.length <= 1) {
         navBtns.forEach(btn => btn.style.display = 'none');
       } else {
@@ -369,7 +342,6 @@
     function changeImage(direction, event) {
       event.stopPropagation();
       currentIndex += direction;
-      
       if (currentIndex < 0) {
         currentIndex = currentProjectImages.length - 1;
       } else if (currentIndex >= currentProjectImages.length) {
@@ -386,6 +358,5 @@
       }
     });
   </script>
-
 </body>
 </html>
