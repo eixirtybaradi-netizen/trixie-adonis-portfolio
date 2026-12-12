@@ -288,7 +288,7 @@ a { text-decoration: none; color: inherit; }
   letter-spacing: 1px;
 }
 
-/* ========== BAGONG ABOUT SECTION (Base sa Inspo mo) ========== */
+/* ========== BAGONG ABOUT SECTION ========== */
 .about-layout {
   display: grid;
   grid-template-columns: 1fr 1fr; 
@@ -296,13 +296,17 @@ a { text-decoration: none; color: inherit; }
   align-items: center;
 }
 
+/* Frame ng Picture (Malinis at walang pink scalloped) */
 .about-img-wrapper {
-  background-color: var(--maroon);
+  position: relative;
+  max-width: 400px;
+  margin: 0 auto;
   padding: 15px;
+  background-color: var(--maroon); 
   border-radius: 20px;
   box-shadow: 10px 15px 30px rgba(0,0,0,0.15);
   
-  /* Scalloped effect */
+  /* Scalloped effect sa gilid ng maroon box */
   -webkit-mask-image: radial-gradient(circle at 15px 0, transparent 15px, black 16px);
   mask-image: radial-gradient(circle at 15px 0, transparent 15px, black 16px);
   -webkit-mask-size: 30px 100%;
@@ -319,6 +323,7 @@ a { text-decoration: none; color: inherit; }
   border-radius: 12px;
   display: block;
   object-fit: cover;
+  border: 4px solid var(--cream); /* Puting border sa picture */
 }
 
 .about-text-content {
