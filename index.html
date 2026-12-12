@@ -122,7 +122,7 @@
     </div>
   </section>
 
-  <!--   <!-- 2. SELECTED WORKS SECTION -->
+  <!-- 2. SELECTED WORKS SECTION -->
   <section id="work" class="section bg-pink-light">
     <div class="container">
       <h2 class="section-title">Selected Works</h2>
@@ -205,7 +205,7 @@
     </div>
   </section>
 
-    <!-- 3. ABOUT SECTION -->
+  <!-- 3. ABOUT SECTION -->
   <section id="about" class="section bg-maroon text-light">
     <div class="container about-grid">
       
@@ -221,9 +221,8 @@
       
       <div class="about-right">
         <div class="about-image-container">
-          <!-- Ito na yung picture mo -->
+          <!-- Walang box, may vintage effect -->
           <img src="images/pfp.jpg" alt="Trixie Adonis" class="about-arched-img">
-          
           <h3 class="script-text">Trixie Adonis</h3>
           <p>Visual Designer</p>
           <a href="#contact" class="link-underline">Get in touch</a>
@@ -265,9 +264,8 @@
         </form>
       </div>
       
-       <div class="testi-right">
+      <div class="testi-right">
         <div class="pattern-bg">
-          <!-- Ito na yung bagong picture -->
           <img src="images/review-pic.jpg" alt="Good things are coming" class="arched-img">
         </div>
       </div>
@@ -301,11 +299,9 @@
   <div id="lightbox" class="lightbox" onclick="closeModal(event)">
     <button class="close-btn" onclick="closeModal(event)">&times;</button>
     
-    <!-- Navigation Buttons -->
     <button class="nav-btn prev" onclick="changeImage(-1, event)">&#10094;</button>
     <button class="nav-btn next" onclick="changeImage(1, event)">&#10095;</button>
     
-    <!-- Image Container -->
     <img id="lightbox-img" src="" alt="Project Screenshot">
   </div>
 
@@ -354,17 +350,13 @@
     function openModal(projectKey) {
       currentProjectImages = projectsData[projectKey];
       currentIndex = 0;
-      
-      // Update image
       lightboxImg.src = currentProjectImages[currentIndex];
       
-      // Itago ang arrows kung isang picture lang naman
       if (currentProjectImages.length <= 1) {
         navBtns.forEach(btn => btn.style.display = 'none');
       } else {
         navBtns.forEach(btn => btn.style.display = 'flex');
       }
-
       lightbox.style.display = 'flex';
     }
 
@@ -376,7 +368,6 @@
 
     function changeImage(direction, event) {
       event.stopPropagation();
-      
       currentIndex += direction;
       
       if (currentIndex < 0) {
@@ -384,11 +375,9 @@
       } else if (currentIndex >= currentProjectImages.length) {
         currentIndex = 0;
       }
-      
       lightboxImg.src = currentProjectImages[currentIndex];
     }
 
-    // Keyboard support (Pwede gamitin yung Left at Right arrow keys sa keyboard)
     document.addEventListener('keydown', function(event) {
       if (lightbox.style.display === 'flex') {
         if (event.key === 'ArrowLeft') changeImage(-1, event);
