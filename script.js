@@ -65,3 +65,13 @@ filterBtns.forEach(btn => {
     renderProjects(btn.dataset.filter);
   });
 });
+    // ================= INTRO ANIMATION =================
+    // Mawawala ang intro screen pagkalipas ng 3.5 seconds
+    window.addEventListener('load', () => {
+      setTimeout(() => {
+        const intro = document.getElementById('intro-screen');
+        if (intro) {
+          intro.classList.add('hidden');
+        }
+      }, 3500); // 3500ms = 3.5 seconds
+    });
