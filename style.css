@@ -384,7 +384,7 @@ a { text-decoration: none; color: inherit; }
 .about-img-wrapper {
   position: relative;
   width: 100%;
-  max-width: 380px; /* Ito ang nagko-control para hindi lumaki nang sobra */
+  max-width: 380px;
   margin: 0 auto;
   padding: 12px;
   background-color: var(--maroon); 
@@ -396,7 +396,7 @@ a { text-decoration: none; color: inherit; }
 .about-scalloped-img {
   width: 100%;
   height: auto;
-  max-height: 450px; /* Para hindi maging sobrang haba */
+  max-height: 450px;
   border-radius: 8px;
   display: block;
   object-fit: cover;
@@ -696,7 +696,7 @@ a { text-decoration: none; color: inherit; }
 .nav-btn.prev { left: 30px; }
 .nav-btn.next { right: 30px; }
 
-/* ========== INTRO ANIMATION (Scalloped & Color Shift) ========== */
+/* ========== INTRO ANIMATION (Perfect Circle) ========== */
 #intro-screen {
   position: fixed;
   top: 0; left: 0; width: 100vw; height: 100vh;
@@ -746,17 +746,7 @@ a { text-decoration: none; color: inherit; }
   width: 0;
   height: 0;
   background-color: var(--cream);
-  
-  -webkit-mask-image: radial-gradient(circle at 15px 0, transparent 15px, black 16px);
-  mask-image: radial-gradient(circle at 15px 0, transparent 15px, black 16px);
-  -webkit-mask-size: 30px 100%;
-  mask-size: 30px 100%;
-  -webkit-mask-repeat: repeat-x;
-  mask-repeat: repeat-x;
-  -webkit-mask-position: center;
-  mask-position: center;
-  border-radius: 20px;
-
+  border-radius: 50%; /* Perfect Circle */
   display: flex;
   justify-content: center;
   align-items: center;
@@ -806,22 +796,23 @@ a { text-decoration: none; color: inherit; }
 }
 
 .geo-star {
-  font-size: 1.5rem;
-  animation-delay: 2.5s;
+  font-size: 2.5rem; /* Pinalaki */
+  animation-delay: 2.2s;
 }
 
 .geo-dot {
-  width: 8px;
-  height: 8px;
+  width: 15px; /* Pinalaki */
+  height: 15px;
   background-color: var(--pink-light);
   border-radius: 50%;
-  animation-delay: 2.5s;
+  animation-delay: 2.4s;
 }
 
-.star-1 { top: -20px; right: -10px; animation-delay: 2.2s; }
-.star-2 { bottom: 10px; left: -20px; animation-delay: 2.4s; font-size: 1rem; }
-.dot-1 { top: 40%; left: -40px; animation-delay: 2.6s; }
-.dot-2 { bottom: -30px; right: 40px; width: 12px; height: 12px; animation-delay: 2.8s; }
+/* Inayos ang posisyon para hindi mag-overlap sa text */
+.star-1 { top: -30px; right: -20px; }
+.star-2 { bottom: -10px; left: -30px; font-size: 1.8rem; }
+.dot-1 { top: 30%; left: -50px; }
+.dot-2 { bottom: -40px; right: 50px; width: 20px; height: 20px; }
 
 /* ========== RESPONSIVE (Para sa Mobile) ========== */
 @media (max-width: 900px) {
