@@ -93,7 +93,6 @@ a { text-decoration: none; color: inherit; }
   align-items: center;
 }
 
-/* Eleganteng Logo */
 .logo {
   font-family: var(--font-serif);
   font-size: 1.5rem;
@@ -103,7 +102,6 @@ a { text-decoration: none; color: inherit; }
   transition: color 0.3s ease;
 }
 
-/* Eleganteng Links */
 .nav-links { 
   display: flex; 
   gap: 40px; 
@@ -121,7 +119,6 @@ a { text-decoration: none; color: inherit; }
   transition: color 0.3s ease;
 }
 
-/* Hover effect: Maninipis na guhit sa ilalim */
 .nav-links a::after {
   content: '';
   position: absolute;
@@ -195,14 +192,15 @@ a { text-decoration: none; color: inherit; }
   opacity: 0.8;
 }
 
-/* ========== LACE & POLKA DOT BORDER ========== */
+/* ========== LACE & POLKA DOT BORDER (STABLE) ========== */
 .header-border-container {
   width: 100%;
   display: flex;
   flex-direction: column;
   line-height: 0;
   position: relative;
-  z-index: 2;
+  z-index: 10; /* Naka-lock sa ibabaw */
+  background-color: var(--cream); 
 }
 
 .white-lace-edge {
@@ -497,7 +495,6 @@ a { text-decoration: none; color: inherit; }
   align-items: center;
 }
 
-/* Comment Form Styles */
 .review-form {
   background: var(--cream);
   padding: 40px;
@@ -506,9 +503,7 @@ a { text-decoration: none; color: inherit; }
   border: 1px solid rgba(74, 28, 36, 0.1);
 }
 
-.form-group {
-  margin-bottom: 20px;
-}
+.form-group { margin-bottom: 20px; }
 
 .form-group label {
   display: block;
@@ -540,9 +535,7 @@ a { text-decoration: none; color: inherit; }
   border-color: var(--maroon);
 }
 
-.form-group textarea {
-  resize: vertical;
-}
+.form-group textarea { resize: vertical; }
 
 .btn-submit {
   background-color: var(--maroon);
@@ -563,7 +556,7 @@ a { text-decoration: none; color: inherit; }
   transform: translateY(-2px);
 }
 
-/* Right Side Image - NAKA-LOCK SA PWESTO */
+/* Right Side Image (Stable) */
 .testi-right {
   display: flex;
   justify-content: center;
@@ -643,9 +636,7 @@ a { text-decoration: none; color: inherit; }
   transition: color 0.3s, opacity 0.3s;
 }
 
-.socials a:hover { 
-  color: var(--cream);
-}
+.socials a:hover { color: var(--cream); }
 
 .socials .divider {
   color: var(--pink-light);
@@ -752,54 +743,25 @@ a { text-decoration: none; color: inherit; }
     font-size: 0.75rem; 
   }
   
-  .section-title {
-    font-size: 2.5rem;
-    text-align: center;
-  }
-  .hero-content h1 {
-    font-size: 2.8rem;
-    line-height: 1.2;
-  }
-  .footer h2 {
-    font-size: 2.2rem;
-  }
+  .section-title { font-size: 2.5rem; text-align: center; }
+  .hero-content h1 { font-size: 2.8rem; line-height: 1.2; }
+  .footer h2 { font-size: 2.2rem; }
 
   .about-layout {
     grid-template-columns: 1fr; 
     gap: 40px;
     text-align: center;
   }
-  .about-text-content {
-    padding-left: 0;
-  }
-  .about-text-content h2 {
-    font-size: 2.5rem;
-  }
-  .about-tags {
-    justify-content: center;
-  }
-  .about-img-wrapper {
-    max-width: 280px; 
-    margin: 0 auto;
-  }
+  .about-text-content { padding-left: 0; }
+  .about-text-content h2 { font-size: 2.5rem; }
+  .about-tags { justify-content: center; }
+  .about-img-wrapper { max-width: 280px; margin: 0 auto; }
 
-  .split-grid { 
-    grid-template-columns: 1fr; 
-    gap: 40px; 
-  }
-  .review-form {
-    padding: 24px;
-  }
-
-  .hero { 
-    padding-top: 160px; 
-  }
-  .hero-content { 
-    margin-bottom: 40px; 
-  }
-  .work-card { 
-    flex: 0 0 85vw; 
-  }
+  .split-grid { grid-template-columns: 1fr; gap: 40px; }
+  .review-form { padding: 24px; }
+  .hero { padding-top: 160px; }
+  .hero-content { margin-bottom: 40px; }
+  .work-card { flex: 0 0 85vw; }
   
   .nav-btn.prev { left: 10px; }
   .nav-btn.next { right: 10px; }
