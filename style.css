@@ -533,6 +533,7 @@ a { text-decoration: none; color: inherit; }
 .testi-right {
   display: flex;
   justify-content: center;
+  width: 100%;
 }
 
 .pattern-bg {
@@ -543,6 +544,21 @@ a { text-decoration: none; color: inherit; }
   border-radius: 200px 200px 0 0;
   display: flex;
   justify-content: center;
+  width: 100%;
+  max-width: 450px; /* Para may limit */
+  position: relative;
+  z-index: 2;
+  transition: transform 0.1s ease-out; /* Para smooth ang parallax */
+}
+
+.arched-img {
+  width: 100%;
+  max-width: 350px;
+  height: auto;
+  object-fit: cover;
+  border-radius: 150px 150px 0 0;
+  border: 6px solid var(--cream);
+  display: block;
 }
 
 .arched-img {
