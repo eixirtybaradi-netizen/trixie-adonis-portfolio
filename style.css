@@ -291,45 +291,36 @@ a { text-decoration: none; color: inherit; }
 /* ========== BAGONG ABOUT SECTION (Base sa Inspo mo) ========== */
 .about-layout {
   display: grid;
-  grid-template-columns: 1fr 1.2fr;
+  grid-template-columns: 1fr 1fr; 
   gap: 60px;
   align-items: center;
 }
 
-/* Scalloped Image Frame */
 .about-img-wrapper {
-  position: relative;
+  background-color: var(--maroon);
   padding: 15px;
-  background-color: var(--pink-light);
-  /* Scalloped Edge Trick */
-  mask-image: radial-gradient(10px at 50% 0, transparent 98%, black 100%);
-  mask-size: 20px 100%;
-  mask-repeat: repeat-x;
-  -webkit-mask-image: radial-gradient(10px at 50% 0, transparent 98%, black 100%);
-  -webkit-mask-size: 20px 100%;
-  -webkit-mask-repeat: repeat-x;
-  
-  /* Border trick for scallops */
   border-radius: 20px;
-  box-shadow: 0 20px 40px rgba(0,0,0,0.1);
+  box-shadow: 10px 15px 30px rgba(0,0,0,0.15);
+  
+  /* Scalloped effect */
+  -webkit-mask-image: radial-gradient(circle at 15px 0, transparent 15px, black 16px);
+  mask-image: radial-gradient(circle at 15px 0, transparent 15px, black 16px);
+  -webkit-mask-size: 30px 100%;
+  mask-size: 30px 100%;
+  -webkit-mask-repeat: repeat-x;
+  mask-repeat: repeat-x;
+  -webkit-mask-position: center;
+  mask-position: center;
 }
 
-/* Alternative scalloped border para sa picture */
 .about-scalloped-img {
   width: 100%;
   height: auto;
-  border-radius: 16px;
-  border: 12px solid var(--maroon);
-  /* Gagamit tayo ng mask para sa scalloped border effect */
-  -webkit-mask-image: radial-gradient(10px at 50% 0, transparent 98%, black 100%);
-  mask-image: radial-gradient(10px at 50% 0, transparent 98%, black 100%);
-  -webkit-mask-size: 20px 100%;
-  mask-size: 20px 100%;
-  -webkit-mask-repeat: repeat-x;
-  mask-repeat: repeat-x;
+  border-radius: 12px;
+  display: block;
+  object-fit: cover;
 }
 
-/* Right Side Content */
 .about-text-content {
   padding-left: 20px;
 }
@@ -349,15 +340,16 @@ a { text-decoration: none; color: inherit; }
   font-size: 3.5rem;
   font-weight: 400;
   color: var(--maroon);
-  line-height: 1.2;
+  line-height: 1.1;
   margin-bottom: 24px;
 }
 
 .about-text-content p {
-  font-size: 1rem;
+  font-size: 1.05rem;
   color: var(--text-dark);
   opacity: 0.8;
   margin-bottom: 32px;
+  line-height: 1.6;
 }
 
 /* Pill Tags */
@@ -370,7 +362,7 @@ a { text-decoration: none; color: inherit; }
 .about-tags span {
   background-color: var(--maroon);
   color: var(--pink-light);
-  padding: 10px 20px;
+  padding: 10px 24px;
   border-radius: 50px;
   font-size: 0.85rem;
   font-weight: 500;
@@ -653,7 +645,7 @@ a { text-decoration: none; color: inherit; }
 
   /* About Section Mobile */
   .about-layout {
-    grid-template-columns: 1fr; /* Gawing pababa sa mobile */
+    grid-template-columns: 1fr; 
     gap: 40px;
     text-align: center;
   }
@@ -665,6 +657,10 @@ a { text-decoration: none; color: inherit; }
   }
   .about-tags {
     justify-content: center;
+  }
+  .about-img-wrapper {
+    max-width: 350px;
+    margin: 0 auto;
   }
 
   /* Reviews Section */
