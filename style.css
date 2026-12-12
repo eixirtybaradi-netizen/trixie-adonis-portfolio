@@ -78,85 +78,71 @@ a { text-decoration: none; color: inherit; }
   position: fixed;
   top: 0; left: 0; right: 0;
   z-index: 1000;
-  background: rgba(249, 246, 239, 0.95);
-  backdrop-filter: blur(10px);
-  border-bottom: 1px solid rgba(0,0,0,0.05);
+  background: rgba(249, 246, 239, 0.85); /* Medyo transparent */
+  backdrop-filter: blur(15px); /* Mas malakas na blur */
+  border-bottom: 2px solid var(--maroon); /* Kapal ng border */
+  transition: all 0.3s ease;
 }
+
 .nav-container {
   max-width: 1200px;
   margin: 0 auto;
-  padding: 20px 24px;
+  padding: 24px 24px; /* Dinagdagan ang taas */
   display: flex;
   justify-content: space-between;
   align-items: center;
 }
+
 .logo {
   font-family: var(--font-serif);
-  font-size: 1.3rem;
+  font-size: 1.6rem; /* Pinalaki ang logo */
   font-weight: 600;
-  letter-spacing: 2px;
+  letter-spacing: 3px;
+  color: var(--maroon);
+  transition: color 0.3s ease;
 }
-.nav-links { display: flex; gap: 32px; list-style: none; }
+
+.logo:hover {
+  color: var(--pink-light);
+  text-shadow: 2px 2px 0px var(--maroon); /* Cute shadow effect */
+}
+
+.nav-links { 
+  display: flex; 
+  gap: 36px; 
+  list-style: none; 
+}
+
 .nav-links a {
+  font-family: var(--font-display); /* Ginamit yung modern font */
   font-size: 0.85rem;
   text-transform: uppercase;
-  letter-spacing: 1px;
-  font-weight: 500;
-  transition: color 0.3s;
-}
-.nav-links a:hover { color: var(--maroon); }
-
-/* ========== HERO ========== */
-.hero {
-  background-color: var(--maroon);
-  padding: 180px 0 0 0; 
-  display: flex;
-  flex-direction: column;
-  align-items: center;
-  text-align: center;
-  position: relative;
-  color: var(--cream);
-  overflow: hidden;
-}
-
-.hero-content {
-  margin-bottom: 60px; 
-  padding: 0 24px; 
-  width: 100%;
-  position: relative;
-  z-index: 2;
-}
-
-.hero-content h1 {
-  font-family: var(--font-serif);
-  font-size: clamp(3rem, 6vw, 5rem);
-  font-weight: 400;
-  margin-bottom: 10px;
-  line-height: 1.1;
-  color: var(--pink-light);
-}
-
-.hero-content h1 .script {
-  font-family: var(--font-cursive);
-  font-size: 1.3em; 
-  color: var(--pink-light);
-  margin-right: -10px; 
-}
-
-.hero-content h2 {
-  font-family: var(--font-serif);
-  font-size: clamp(2rem, 4vw, 3.5rem);
-  font-weight: 400;
   letter-spacing: 2px;
-  margin-bottom: 20px;
+  font-weight: 600;
+  color: var(--text-dark);
+  position: relative;
+  transition: color 0.3s ease;
 }
 
-.hero-content p {
-  font-family: var(--font-sans);
-  font-size: 1rem;
-  letter-spacing: 1px;
-  color: var(--pink-light);
-  opacity: 0.8;
+/* Hover effect: Lalabas ang underline */
+.nav-links a::after {
+  content: '';
+  position: absolute;
+  width: 0;
+  height: 2px;
+  bottom: -6px;
+  left: 50%;
+  background-color: var(--maroon);
+  transition: all 0.3s ease;
+  transform: translateX(-50%);
+}
+
+.nav-links a:hover {
+  color: var(--maroon);
+}
+
+.nav-links a:hover::after {
+  width: 100%;
 }
 
 /* ========== LACE & POLKA DOT BORDER ========== */
