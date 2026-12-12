@@ -299,7 +299,7 @@ a { text-decoration: none; color: inherit; }
 /* Frame ng Picture (Malinis na box) */
 .about-img-wrapper {
   position: relative;
-  max-width: 360px; /* Pinaliit ang picture */
+  max-width: 380px; /* Pinaliit ang picture */
   margin: 0 auto;
   padding: 10px; /* Kapal ng maroon frame */
   background-color: var(--maroon); 
